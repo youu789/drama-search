@@ -39,3 +39,7 @@ npm start
 ## 参考与许可
 
 复用用户既有drama-scene-indexer数据规范，参考 https://github.com/wdkns/wdkns-skills 的媒体工作流。网站代码独立实现，按MIT许可（LICENSE）提供；软件许可不授予影视作品、字幕或截图的传播权。
+
+## GitHub Pages 静态展示
+
+公开地址：https://youu789.github.io/drama-search/ 。静态文件在docs/，使用相对路径支持仓库子目录。GitHub Settings → Pages → Deploy from a branch → main /docs → Save。更新数据后运行npm run build:pages，再提交docs/目录。检索在浏览器完成，没有Node后端、账户或付费调用。当前不提供影视截图与视频；详情保留分析限制及复核状态。数据随Git仓库版本保存，不依赖临时磁盘。

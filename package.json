@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "start": "node scripts/prepare-demo.mjs && node server.mjs",
-    "test": "node --test tests.mjs",
-    "import": "node scripts/import.mjs"
+    "test": "node --test tests.mjs pages-tests.mjs",
+    "import": "node scripts/import.mjs",
+    "build:pages": "node scripts/build-pages.mjs"
   },
   "engines": {
     "node": ">=22"
