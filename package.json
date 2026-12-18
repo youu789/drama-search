@@ -1,0 +1,14 @@
+{
+  "name": "drama-search",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/prepare-demo.mjs && node server.mjs",
+    "test": "node --test tests.mjs",
+    "import": "node scripts/import.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

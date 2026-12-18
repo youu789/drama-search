@@ -1,0 +1,1 @@
+import fs from 'node:fs';import path from 'node:path';const dir=path.resolve(process.env.DATA_DIR||'data');fs.mkdirSync(dir,{recursive:true});if(!fs.existsSync(path.join(dir,'store.json')))fs.copyFileSync(new URL('../demo/store.json',import.meta.url),path.join(dir,'store.json'));
