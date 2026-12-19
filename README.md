@@ -43,3 +43,9 @@ npm start
 ## GitHub Pages 静态展示
 
 公开地址：https://youu789.github.io/drama-search/ 。静态文件在docs/，使用相对路径支持仓库子目录。GitHub Settings → Pages → Deploy from a branch → main /docs → Save。更新数据后运行npm run build:pages，再提交docs/目录。检索在浏览器完成，没有Node后端、账户或付费调用。当前不提供影视截图与视频；详情保留分析限制及复核状态。数据随Git仓库版本保存，不依赖临时磁盘。
+
+## 共享密码部署
+
+默认npm start运行服务端密码保护版。Render需Web Service，HOST=0.0.0.0，SITE_PASSWORD设为至少16字符的共享密码（仅填环境变量，不提交Git）。未配置时返回503，防止误公开。会话8小时，HttpOnly/SameSite Cookie，生产环境Secure，密码尝试限流。重启清除会话；换密码并重启可撤销访问。/healthz仅作存活检查。所有索引、页面文件、截图和视频Range接口均在验证之后提供。
+
+旧Render Static Site和GitHub Pages不受本服务保护，必须停用；已发布的公共GitHub索引历史无法靠密码收回，应将仓库设私有并通过GitHub授权连接Render。密码仅控制今后的服务访问，不能阻止有权限访客复制内容。

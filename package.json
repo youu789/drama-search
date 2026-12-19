@@ -4,10 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node scripts/prepare-demo.mjs && node server.mjs",
-    "test": "node --test tests.mjs pages-tests.mjs",
+    "start": "node scripts/prepare-demo.mjs && node protected-server.mjs",
+    "test": "node --test tests.mjs pages-tests.mjs auth-tests.mjs",
     "import": "node scripts/import.mjs",
-    "build:pages": "node scripts/build-pages.mjs"
+    "build:pages": "node scripts/build-pages.mjs",
+    "start:local": "node scripts/prepare-demo.mjs && node server.mjs"
   },
   "engines": {
     "node": ">=22"
